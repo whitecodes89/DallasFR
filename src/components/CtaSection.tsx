@@ -13,7 +13,7 @@ export function CtaSection({
   buttonLabel = 'Request an Estimate',
 }: CtaSectionProps) {
   return (
-    <section className="bg-navy-900 text-white py-16 lg:py-20">
+    <section className="bg-navy-900 text-white py-16 lg:py-20 border-t border-navy-800">
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center space-y-5">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-white">
@@ -25,7 +25,7 @@ export function CtaSection({
           <div className="pt-2">
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md bg-amber-gold text-white font-semibold text-sm hover:bg-amber-gold-hover transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-gold-soft"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-md bg-amber-gold text-white font-semibold text-sm shadow-sm hover:bg-amber-gold-hover transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-gold-soft"
             >
               <span>{buttonLabel}</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />

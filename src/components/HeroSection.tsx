@@ -50,14 +50,14 @@ export function HomeHero({
             <div className="pt-2 flex flex-wrap items-center gap-4">
               <Link
                 to={primaryCtaPath}
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-md bg-amber-gold text-white font-semibold text-sm hover:bg-amber-gold-hover transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-gold-soft"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-md bg-amber-gold text-white font-semibold text-sm shadow-sm hover:bg-amber-gold-hover transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-gold-soft"
               >
                 <span>{primaryCtaLabel}</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
               <a
                 href={secondaryCtaHref}
-                className="inline-flex items-center px-6 py-3.5 rounded-md border border-white/25 text-white font-medium text-sm hover:bg-white/10 transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="inline-flex items-center px-6 py-3.5 rounded-md border border-white/25 text-white font-medium text-sm hover:bg-white/10 hover:border-white/40 transition-colors duration-150 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 {secondaryCtaLabel}
               </a>
@@ -65,7 +65,7 @@ export function HomeHero({
           </div>
 
           <div className="lg:col-span-6">
-            <div className="rounded-lg overflow-hidden border border-white/10 shadow-2xl">
+            <div className="rounded-lg overflow-hidden border border-white/15 shadow-2xl">
               <ResilientImage
                 src={imageSrc}
                 alt={imageAlt}

@@ -90,6 +90,7 @@ export const SITE_CONFIG = {
     endpointUrl: '',
   },
   images: {
+    logoHorizontal: resolveAssetPath('src/assets/images/official_logo_horizontal.jpg'),
     hero: resolveAssetPath('src/assets/images/hero_rebuilt_home_1797348183779.jpg'),
     fire: resolveAssetPath('src/assets/images/service_fire_reconstruction_1797348184481.jpg'),
     water: resolveAssetPath('src/assets/images/service_water_repair_1797348184011.jpg'),

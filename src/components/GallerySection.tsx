@@ -26,7 +26,7 @@ export function GallerySection() {
     <section className="py-16 lg:py-24 bg-surface border-t border-hairline">
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
-          <div className="max-w-2xl space-y-3">
+          <div className="max-w-xl space-y-3">
             <p className="text-sm font-medium text-amber-gold">
               Project Gallery Placeholders
             </p>
@@ -42,7 +42,7 @@ export function GallerySection() {
 
           {/* Interactive Filter Controls */}
           <div
-            className="flex flex-wrap items-center gap-1.5 p-1 bg-surface-muted rounded-md border border-hairline self-start lg:self-auto"
+            className="flex flex-wrap lg:flex-nowrap items-center gap-1 p-1 bg-surface-muted rounded-md border border-hairline self-start lg:self-auto lg:shrink-0"
             role="group"
             aria-label="Filter reconstruction gallery concepts"
           >
@@ -70,7 +70,7 @@ export function GallerySection() {
           {visibleItems.map((item) => (
             <figure
               key={item.id}
-              className="bg-canvas border border-hairline rounded-md overflow-hidden"
+              className="bg-canvas border border-hairline rounded-lg shadow-xs overflow-hidden transition-shadow duration-200 hover:shadow-sm"
             >
               <ResilientImage
                 src={item.imageUrl}

@@ -66,7 +66,7 @@ export function ServiceAreaSection({ compact = false }: ServiceAreaSectionProps)
             </div>
 
             {/* Selected Community Detail Box */}
-            <div className="p-5 bg-canvas border border-hairline rounded-md space-y-2">
+            <div className="p-5 bg-canvas border border-hairline rounded-lg shadow-xs space-y-2">
               <div className="flex items-center justify-between gap-2 text-xs text-charcoal-500">
                 <span>
                   {selectedArea.county} · {selectedArea.regionLabel}

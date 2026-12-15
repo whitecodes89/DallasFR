@@ -11,34 +11,21 @@ export function Footer() {
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Brand Column */}
-          <div className="lg:col-span-4 space-y-4">
+          <div className="lg:col-span-4 space-y-5">
             <Link
               to="/"
-              className="inline-flex items-center gap-2.5 text-xl font-bold tracking-tight text-white"
-              style={{ fontFamily: 'var(--font-display)' }}
+              aria-label={`${SITE_CONFIG.company.provisionalName} — Home`}
+              className="inline-block bg-white rounded-md px-1.5 py-0.5 shadow-xs border border-white/15 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-gold-soft"
             >
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                aria-hidden="true"
-                className="text-white shrink-0"
-              >
-                <path
-                  d="M3 10.5L12 3.5L21 10.5V20.5H15V14H9V20.5H3V10.5Z"
-                  stroke="currentColor"
-                  strokeWidth="1.75"
-                  strokeLinejoin="round"
-                />
-                <path
-                  d="M12 3.5L16.5 7"
-                  stroke="#E5C17B"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                />
-              </svg>
-              <span>{SITE_CONFIG.company.provisionalName}</span>
+              <img
+                src={SITE_CONFIG.images.logoHorizontal}
+                alt={`${SITE_CONFIG.company.provisionalName} — Dallas–Fort Worth Residential Reconstruction`}
+                width={235}
+                height={149}
+                loading="eager"
+                referrerPolicy="no-referrer"
+                className="block h-16 sm:h-[72px] w-auto object-contain"
+              />
             </Link>
 
             <p className="text-sm text-slate-300 leading-relaxed max-w-sm">
@@ -55,7 +42,9 @@ export function Footer() {
 
           {/* Navigation Links */}
           <div className="lg:col-span-2 space-y-3">
-            <h2 className="text-sm font-semibold text-white">Company</h2>
+            <h2 className="text-sm font-semibold text-amber-gold-soft tracking-wide">
+              Company
+            </h2>
             <ul className="space-y-2.5 text-sm text-slate-300">
               <li>
                 <Link to="/" className="hover:text-white transition-colors">
@@ -96,7 +85,7 @@ export function Footer() {
 
           {/* Services Links */}
           <div className="lg:col-span-3 space-y-3">
-            <h2 className="text-sm font-semibold text-white">
+            <h2 className="text-sm font-semibold text-amber-gold-soft tracking-wide">
               Reconstruction Services
             </h2>
             <ul className="space-y-2.5 text-sm text-slate-300">
@@ -124,7 +113,7 @@ export function Footer() {
 
           {/* Contact Placeholders & Social */}
           <div className="lg:col-span-3 space-y-3">
-            <h2 className="text-sm font-semibold text-white">
+            <h2 className="text-sm font-semibold text-amber-gold-soft tracking-wide">
               Contact Information
             </h2>
             <ul className="space-y-3 text-sm text-slate-300">

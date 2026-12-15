@@ -144,7 +144,7 @@ export function HomePage() {
             </div>
 
             <div className="lg:col-span-6">
-              <div className="rounded-md overflow-hidden border border-hairline">
+              <div className="rounded-lg overflow-hidden border border-hairline shadow-sm">
                 <ResilientImage
                   src={SITE_CONFIG.images.craftsmanship}
                   alt="Finish carpenter fitting architectural wood doorway trim during residential reconstruction"
@@ -197,13 +197,16 @@ export function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {WHY_CHOOSE_ITEMS.map((item) => {
               const Icon = item.icon;
               return (
-                <div key={item.title} className="space-y-3">
-                  <div className="w-10 h-10 rounded-md bg-surface-muted border border-hairline flex items-center justify-center text-navy-900">
-                    <Icon className="w-5 h-5" strokeWidth={1.75} aria-hidden="true" />
+                <div
+                  key={item.title}
+                  className="bg-canvas/70 border border-hairline rounded-lg p-6 space-y-3.5 transition-colors duration-150 hover:border-navy-700/30"
+                >
+                  <div className="w-10 h-10 rounded-md bg-surface border border-hairline shadow-2xs flex items-center justify-center text-navy-900">
+                    <Icon className="w-5 h-5 text-amber-gold" strokeWidth={1.75} aria-hidden="true" />
                   </div>
                   <h3 className="text-lg font-semibold text-navy-900">
                     {item.title}
@@ -234,23 +237,30 @@ export function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {PROCESS_STEPS.map((step) => (
-              <div
-                key={step.number}
-                className="bg-surface border border-hairline rounded-md p-6 space-y-3"
-              >
-                <p className="text-2xl font-bold text-amber-gold tabular-nums">
-                  {step.number}
-                </p>
-                <h3 className="text-lg font-semibold text-navy-900">
-                  {step.title}
-                </h3>
-                <p className="text-sm text-charcoal-700 leading-relaxed">
-                  {step.description}
-                </p>
-              </div>
-            ))}
+          <div className="relative">
+            {/* Subtle horizontal step connector on desktop */}
+            <div
+              aria-hidden="true"
+              className="hidden lg:block absolute top-11 left-12 right-12 h-px bg-hairline"
+            />
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              {PROCESS_STEPS.map((step) => (
+                <div
+                  key={step.number}
+                  className="relative bg-surface border border-hairline rounded-lg shadow-xs p-6 flex flex-col space-y-3.5"
+                >
+                  <div className="inline-flex items-center justify-center w-10 h-10 rounded-md bg-navy-900 text-amber-gold-soft text-sm font-bold tabular-nums shadow-2xs relative z-10">
+                    {step.number}
+                  </div>
+                  <h3 className="text-lg font-semibold text-navy-900">
+                    {step.title}
+                  </h3>
+                  <p className="text-sm text-charcoal-700 leading-relaxed">
+                    {step.description}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -280,7 +290,7 @@ export function HomePage() {
               </p>
             </div>
 
-            <div className="lg:col-span-5 bg-navy-900 border border-navy-800 rounded-md p-6 sm:p-8 space-y-5">
+            <div className="lg:col-span-5 bg-navy-900 border border-navy-700/80 rounded-lg shadow-lg p-6 sm:p-8 space-y-5">
               <h3 className="text-lg font-semibold text-white">
                 How Coordination Supports Your Rebuild
               </h3>

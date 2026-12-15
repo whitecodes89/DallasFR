@@ -96,7 +96,7 @@ export function Navigation({
             <div
               role="menu"
               aria-label="Residential Reconstruction Services"
-              className="absolute left-0 top-full mt-3 w-72 bg-surface border border-hairline rounded-md shadow-lg py-2 z-50"
+              className="absolute left-0 top-full mt-3 w-72 bg-surface border border-hairline rounded-lg shadow-lg py-2 z-50"
             >
               {SERVICES_DATA.map((service) => (
                 <Link
@@ -149,7 +149,7 @@ export function Navigation({
       {mobileOpen && (
         <div
           id="mobile-navigation-drawer"
-          className="lg:hidden fixed inset-x-0 top-16 bottom-0 bg-surface z-40 border-t border-hairline overflow-y-auto"
+          className="lg:hidden fixed inset-x-0 top-[72px] bottom-0 bg-surface z-40 border-t border-hairline overflow-y-auto"
         >
           <nav
             aria-label="Mobile Navigation"
@@ -241,7 +241,7 @@ export function Navigation({
             <div className="pt-6">
               <Link
                 to="/contact"
-                className="block w-full text-center px-5 py-3.5 rounded-md bg-navy-900 text-white font-semibold text-sm hover:bg-navy-800 transition-colors"
+                className="block w-full text-center px-5 py-3.5 rounded-md bg-amber-gold text-white font-semibold text-sm shadow-xs hover:bg-amber-gold-hover transition-colors"
               >
                 Request an Estimate
               </Link>

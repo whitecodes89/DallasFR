@@ -23,7 +23,7 @@ export function TestimonialsSection() {
           {SITE_CONFIG.testimonialPlaceholders.map((item, idx) => (
             <article
               key={item.id}
-              className="bg-surface border border-hairline rounded-md p-6 flex flex-col justify-between space-y-6"
+              className="bg-surface border border-hairline rounded-lg shadow-xs p-6 flex flex-col justify-between space-y-6"
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between text-xs text-charcoal-500">

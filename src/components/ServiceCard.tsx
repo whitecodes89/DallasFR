@@ -12,7 +12,7 @@ export function ServiceCard({ service, index }: ServiceCardProps) {
   const numberLabel = String(index + 1).padStart(2, '0');
 
   return (
-    <article className="group bg-surface border border-hairline rounded-md overflow-hidden flex flex-col transition-colors duration-150 hover:border-navy-700/40">
+    <article className="group h-full bg-surface border border-hairline rounded-lg shadow-xs overflow-hidden flex flex-col transition-all duration-200 hover:shadow-md hover:border-navy-700/35">
       <Link to={service.path} className="block overflow-hidden">
         <ResilientImage
           src={service.image}
