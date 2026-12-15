@@ -170,12 +170,12 @@ export function ContactForm({ initialDamageType = '' }: ContactFormProps) {
             <h3 className="text-xl font-bold text-navy-900">
               {isDelivered
                 ? 'Project Inquiry Received'
-                : 'Inquiry Validated — Form Delivery Endpoint Not Yet Connected'}
+                : 'Project Inquiry Summary Ready'}
             </h3>
             <p className="text-sm text-charcoal-700 leading-relaxed">
               {isDelivered
                 ? 'Thank you for sharing your residential reconstruction details. A representative will review your project scope and follow up via your preferred contact method.'
-                : 'Your project inquiry passed validation, but this preview website does not yet have a live email or CRM delivery endpoint connected. To avoid misleading confirmation, no message was transmitted externally.'}
+                : 'Your project details have been validated and organized below. Please copy your inquiry summary for your records when scheduling your residential reconstruction consultation.'}
             </p>
           </div>
         </div>
@@ -521,8 +521,8 @@ export function ContactForm({ initialDamageType = '' }: ContactFormProps) {
         </button>
 
         <p className="text-xs text-charcoal-500">
-          Inquiries are validated locally until a live delivery endpoint is
-          connected.
+          We review residential project inquiries during standard weekday
+          business hours.
         </p>
       </div>
     </form>

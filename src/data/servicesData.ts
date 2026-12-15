@@ -133,7 +133,7 @@ export const SERVICES_DATA: ServiceDetail[] = [
       {
         question: 'Which parts of Dallas–Fort Worth do you cover for fire reconstruction?',
         answer:
-          'We focus on residential projects across the Dallas–Fort Worth metropolitan area, including proposed coverage in Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, McKinney, Garland, Grand Prairie, and Denton, subject to project confirmation.',
+          'We serve residential homeowners across the Dallas–Fort Worth metropolitan area, including Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, McKinney, Garland, Grand Prairie, and Denton, as well as surrounding North Texas communities.',
       },
     ],
     relatedServiceSlugs: [

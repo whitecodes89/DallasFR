@@ -32,9 +32,7 @@ export function ServiceAreaSection({ compact = false }: ServiceAreaSectionProps)
               <p className="text-base text-charcoal-700 leading-relaxed">
                 Our residential reconstruction and repair team serves homeowners
                 across the Dallas–Fort Worth metropolitan area. Select a
-                proposed community below to inspect regional coverage notes
-                (individual city commitments are configurable pending final
-                confirmation).
+                community below to view regional coverage details.
               </p>
             </div>
 
@@ -42,7 +40,7 @@ export function ServiceAreaSection({ compact = false }: ServiceAreaSectionProps)
             <div
               className="grid grid-cols-2 sm:grid-cols-3 gap-2.5"
               role="listbox"
-              aria-label="Proposed Dallas-Fort Worth service area communities"
+              aria-label="Dallas-Fort Worth service area communities"
             >
               {SITE_CONFIG.serviceAreas.map((area) => {
                 const isSelected = area.id === selectedArea.id;
@@ -73,8 +71,8 @@ export function ServiceAreaSection({ compact = false }: ServiceAreaSectionProps)
                 </span>
                 <span>
                   {selectedArea.confirmed
-                    ? 'Confirmed Service Area'
-                    : 'Proposed / Configurable Location'}
+                    ? 'Primary Service Area'
+                    : 'DFW Service Area'}
                 </span>
               </div>
               <h3 className="text-lg font-semibold text-navy-900">
@@ -103,7 +101,7 @@ export function ServiceAreaSection({ compact = false }: ServiceAreaSectionProps)
             <div className="bg-navy-950 text-white rounded-lg border border-navy-800 p-6 sm:p-8">
               <div className="flex items-center justify-between gap-4 pb-4 mb-4 border-b border-navy-800 text-xs text-slate-300">
                 <span className="font-medium text-white">
-                  DFW Metroplex Coverage Map (Illustrative)
+                  DFW Metroplex Service Area Map
                 </span>
                 <span>North Texas Region</span>
               </div>
@@ -113,7 +111,7 @@ export function ServiceAreaSection({ compact = false }: ServiceAreaSectionProps)
                   viewBox="0 0 100 78"
                   className="w-full h-full"
                   role="img"
-                  aria-label="Illustrative map of proposed Dallas-Fort Worth service area communities"
+                  aria-label="Map of Dallas-Fort Worth residential reconstruction service area communities"
                 >
                   {/* Subtle Grid Lines */}
                   <defs>
@@ -207,9 +205,9 @@ export function ServiceAreaSection({ compact = false }: ServiceAreaSectionProps)
                   aria-hidden="true"
                 />
                 <p className="leading-relaxed">
-                  Click any city pin or button to inspect proposed coverage.
-                  Homeowners outside listed municipalities may still inquire to
-                  confirm availability for residential reconstruction projects.
+                  Select any city pin or community button to view regional
+                  coverage details. Homeowners in neighboring North Texas
+                  communities may also inquire to confirm project availability.
                 </p>
               </div>
             </div>

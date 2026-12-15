@@ -74,7 +74,7 @@ export function HomeHero({
               />
             </div>
             <p className="mt-3 text-xs text-slate-400">
-              Architectural example of residential property reconstruction and exterior finishes.
+              Residential property reconstruction and exterior architectural finishes.
             </p>
           </div>
         </div>

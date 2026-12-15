@@ -113,8 +113,7 @@ export function ServiceDetailPage({ slug }: ServiceDetailPageProps) {
                 />
               </div>
               <p className="text-xs text-charcoal-500">
-                Illustrative architectural interior showing finished residential
-                reconstruction quality.
+                Finished residential interior reconstruction, carpentry, and surface detail.
               </p>
             </div>
           </div>

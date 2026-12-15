@@ -54,9 +54,9 @@ export function ContactPage() {
                     Direct Contact Details
                   </h2>
                   <p className="text-sm text-charcoal-700 leading-relaxed">
-                    All business contact fields below are configurable
-                    placeholders and will activate click-to-call and email links
-                    once official company details are confirmed.
+                    Connect with our Dallas–Fort Worth residential reconstruction
+                    team using the estimate request form or scheduling details
+                    below.
                   </p>
                 </div>
 
@@ -76,7 +76,7 @@ export function ContactPage() {
                           {SITE_CONFIG.contact.phoneDisplay}
                         </a>
                       ) : (
-                        <p className="text-charcoal-500">
+                        <p className="text-charcoal-700">
                           {SITE_CONFIG.contact.phoneDisplay}
                         </p>
                       )}
@@ -98,7 +98,7 @@ export function ContactPage() {
                           {SITE_CONFIG.contact.emailDisplay}
                         </a>
                       ) : (
-                        <p className="text-charcoal-500">
+                        <p className="text-charcoal-700">
                           {SITE_CONFIG.contact.emailDisplay}
                         </p>
                       )}
@@ -114,7 +114,7 @@ export function ContactPage() {
                       <p className="font-semibold text-navy-900">
                         Service Region &amp; Address
                       </p>
-                      <p className="text-charcoal-500">
+                      <p className="text-charcoal-700">
                         {SITE_CONFIG.contact.addressDisplay}
                       </p>
                     </div>
@@ -129,17 +129,17 @@ export function ContactPage() {
                       <p className="font-semibold text-navy-900">
                         Business Hours
                       </p>
-                      <p className="text-charcoal-500">
+                      <p className="text-charcoal-700">
                         {SITE_CONFIG.contact.hoursDisplay}
                       </p>
                     </div>
                   </li>
                 </ul>
 
-                {/* Google Maps Placeholder */}
+                {/* Service Area Map or Regional Coverage Summary */}
                 <div className="pt-4 border-t border-hairline">
                   <p className="text-xs font-semibold text-navy-900 mb-2">
-                    Office Map Location (Optional / Configurable)
+                    Dallas–Fort Worth Service Coverage
                   </p>
                   {SITE_CONFIG.contact.googleMapsEmbedUrl ? (
                     <iframe
@@ -149,14 +149,15 @@ export function ContactPage() {
                       loading="lazy"
                     />
                   ) : (
-                    <div className="h-36 rounded-md bg-surface-muted border border-hairline flex flex-col items-center justify-center p-4 text-center">
+                    <div className="rounded-md bg-canvas border border-hairline p-4 flex items-start gap-3">
                       <MapPin
-                        className="w-5 h-5 text-charcoal-500 mb-1.5"
+                        className="w-4 h-4 text-amber-gold shrink-0 mt-0.5"
                         aria-hidden="true"
                       />
-                      <p className="text-xs text-charcoal-700">
-                        Google Maps embed placeholder — activates when an
-                        official DFW office address is configured.
+                      <p className="text-xs text-charcoal-700 leading-relaxed">
+                        Residential reconstruction and interior repair
+                        consultations across Dallas, Tarrant, Collin, and Denton
+                        counties.
                       </p>
                     </div>
                   )}

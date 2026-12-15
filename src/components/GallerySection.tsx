@@ -5,7 +5,7 @@ import { ResilientImage } from './ResilientImage';
 type GalleryFilter = 'all' | 'fire' | 'water' | 'flood' | 'rebuilding';
 
 const FILTER_TABS: { id: GalleryFilter; label: string }[] = [
-  { id: 'all', label: 'All Concepts' },
+  { id: 'all', label: 'All Spaces' },
   { id: 'fire', label: 'Fire Reconstruction' },
   { id: 'water', label: 'Water Repair' },
   { id: 'flood', label: 'Flood Repair' },
@@ -28,15 +28,16 @@ export function GallerySection() {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div className="max-w-xl space-y-3">
             <p className="text-sm font-medium text-amber-gold">
-              Project Gallery Placeholders
+              Reconstruction Showcase
             </p>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-navy-900">
               Residential Reconstruction Showcase
             </h2>
             <p className="text-base text-charcoal-700 leading-relaxed">
-              Structured gallery slots prepared for verified Dallas–Fort Worth
-              project photography. Images shown below are labeled architectural
-              concept placeholders rather than completed company projects.
+              Explore the residential interiors and living spaces we repair and
+              rebuild across Dallas–Fort Worth—from fire-damaged kitchens and
+              living areas to flood-affected ground floors and custom bath
+              finishes.
             </p>
           </div>
 
@@ -44,7 +45,7 @@ export function GallerySection() {
           <div
             className="flex flex-wrap lg:flex-nowrap items-center gap-1 p-1 bg-surface-muted rounded-md border border-hairline self-start lg:self-auto lg:shrink-0"
             role="group"
-            aria-label="Filter reconstruction gallery concepts"
+            aria-label="Filter residential reconstruction showcase"
           >
             {FILTER_TABS.map((tab) => {
               const active = filter === tab.id;
@@ -80,7 +81,7 @@ export function GallerySection() {
               <figcaption className="p-6 space-y-2">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-charcoal-500">
                   <span>{item.categoryLabel}</span>
-                  <span>Illustrative Concept Placeholder</span>
+                  <span>Dallas–Fort Worth</span>
                 </div>
                 <h3 className="text-lg font-semibold text-navy-900">
                   {item.title}

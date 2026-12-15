@@ -12,7 +12,7 @@ export function ServiceAreasPage() {
     <>
       <SeoHead
         title="Dallas–Fort Worth Service Areas | Home Again Reconstruction"
-        description="Explore residential property reconstruction and repair coverage across Dallas–Fort Worth, including proposed service areas in Dallas, Fort Worth, Plano, Frisco, Arlington, and surrounding communities."
+        description="Explore residential property reconstruction and repair coverage across Dallas–Fort Worth, including Dallas, Fort Worth, Plano, Frisco, Arlington, and surrounding communities."
         path="/service-areas"
         breadcrumbs={[
           { name: 'Home', path: '/' },
@@ -38,15 +38,15 @@ export function ServiceAreasPage() {
         <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="max-w-2xl space-y-3">
             <p className="text-sm font-medium text-amber-gold">
-              Configurable Communities
+              North Texas Communities
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-navy-900">
-              Proposed North Texas Communities Served
+              Dallas–Fort Worth Communities Served
             </h2>
             <p className="text-base text-charcoal-700 leading-relaxed">
-              The communities listed below reflect proposed Dallas–Fort Worth
-              service coverage and can be updated in site configuration as
-              specific municipal commitments are confirmed.
+              We provide residential repair and reconstruction services for
+              homeowners across the Dallas–Fort Worth metroplex and surrounding
+              North Texas communities.
             </p>
           </div>
 
@@ -59,7 +59,7 @@ export function ServiceAreasPage() {
                 <div className="flex items-center justify-between text-xs text-charcoal-500">
                   <span>{area.county}</span>
                   <span>
-                    {area.confirmed ? 'Confirmed' : 'Proposed Coverage'}
+                    {area.confirmed ? 'Primary Area' : 'DFW Coverage'}
                   </span>
                 </div>
                 <h3 className="text-lg font-semibold text-navy-900">

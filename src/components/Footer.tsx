@@ -102,7 +102,7 @@ export function Footer() {
             </ul>
             <div className="pt-2">
               <p className="text-xs font-medium text-slate-400">
-                Proposed DFW Communities
+                Dallas–Fort Worth Communities
               </p>
               <p className="text-xs text-slate-400 mt-1 leading-relaxed">
                 Dallas · Fort Worth · Arlington · Plano · Frisco · Irving ·
@@ -130,7 +130,7 @@ export function Footer() {
                     {SITE_CONFIG.contact.phoneDisplay}
                   </a>
                 ) : (
-                  <span className="text-slate-400">
+                  <span className="text-slate-300">
                     {SITE_CONFIG.contact.phoneDisplay}
                   </span>
                 )}
@@ -148,9 +148,12 @@ export function Footer() {
                     {SITE_CONFIG.contact.emailDisplay}
                   </a>
                 ) : (
-                  <span className="text-slate-400">
+                  <Link
+                    to="/contact"
+                    className="text-slate-300 hover:text-white transition-colors"
+                  >
                     {SITE_CONFIG.contact.emailDisplay}
-                  </span>
+                  </Link>
                 )}
               </li>
               <li className="flex items-start gap-2.5">
@@ -158,7 +161,7 @@ export function Footer() {
                   className="w-4 h-4 text-amber-gold-soft shrink-0 mt-0.5"
                   aria-hidden="true"
                 />
-                <span className="text-slate-400">
+                <span className="text-slate-300">
                   {SITE_CONFIG.contact.addressDisplay}
                 </span>
               </li>
@@ -167,51 +170,53 @@ export function Footer() {
                   className="w-4 h-4 text-amber-gold-soft shrink-0 mt-0.5"
                   aria-hidden="true"
                 />
-                <span className="text-slate-400">
+                <span className="text-slate-300">
                   {SITE_CONFIG.contact.hoursDisplay}
                 </span>
               </li>
             </ul>
 
-            <div className="pt-2">
-              <p className="text-xs font-medium text-slate-400 mb-1.5">
-                Social Profiles (Configurable)
-              </p>
-              <div className="flex items-center gap-4 text-xs text-slate-400">
-                {SITE_CONFIG.social.facebookUrl ? (
-                  <a
-                    href={SITE_CONFIG.social.facebookUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="hover:text-white"
-                  >
-                    Facebook
-                  </a>
-                ) : (
-                  <span>Facebook [Pending]</span>
-                )}
-                <span aria-hidden="true">·</span>
-                {SITE_CONFIG.social.linkedinUrl ? (
-                  <a
-                    href={SITE_CONFIG.social.linkedinUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="hover:text-white"
-                  >
-                    LinkedIn
-                  </a>
-                ) : (
-                  <span>LinkedIn [Pending]</span>
-                )}
+            {(SITE_CONFIG.social.facebookUrl ||
+              SITE_CONFIG.social.linkedinUrl) && (
+              <div className="pt-2">
+                <p className="text-xs font-medium text-slate-400 mb-1.5">
+                  Connect
+                </p>
+                <div className="flex items-center gap-4 text-xs text-slate-300">
+                  {SITE_CONFIG.social.facebookUrl && (
+                    <a
+                      href={SITE_CONFIG.social.facebookUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="hover:text-white transition-colors"
+                    >
+                      Facebook
+                    </a>
+                  )}
+                  {SITE_CONFIG.social.facebookUrl &&
+                    SITE_CONFIG.social.linkedinUrl && (
+                      <span aria-hidden="true">·</span>
+                    )}
+                  {SITE_CONFIG.social.linkedinUrl && (
+                    <a
+                      href={SITE_CONFIG.social.linkedinUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="hover:text-white transition-colors"
+                    >
+                      LinkedIn
+                    </a>
+                  )}
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </div>
 
         <div className="mt-12 pt-8 border-t border-navy-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-400">
           <p>
-            © {currentYear} {SITE_CONFIG.company.provisionalName} (Provisional
-            Brand Name) · {SITE_CONFIG.company.region}. All rights reserved.
+            © {currentYear} {SITE_CONFIG.company.provisionalName} ·{' '}
+            {SITE_CONFIG.company.region}. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <Link

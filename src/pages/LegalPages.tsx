@@ -18,7 +18,7 @@ export function PrivacyPolicyPage() {
       <PageHero
         kicker="Legal Notice"
         title="Privacy Policy"
-        subtitle="How inquiry information is handled on this website (configurable template pending final business entity details)."
+        subtitle="How inquiry information is handled when you request a residential reconstruction estimate."
         breadcrumbs={[
           { name: 'Home', path: '/' },
           { name: 'Privacy Policy', path: '/privacy-policy' },
@@ -28,9 +28,9 @@ export function PrivacyPolicyPage() {
       <section className="py-16 bg-surface">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-sm sm:text-base text-charcoal-700 leading-relaxed">
           <p>
-            <strong>Entity Notice:</strong> This policy applies to{' '}
-            {SITE_CONFIG.company.provisionalName} (provisional brand name;
-            legal entity {SITE_CONFIG.company.legalEntityPlaceholder}).
+            <strong>Scope:</strong> This Privacy Policy applies to residential
+            project inquiries submitted to {SITE_CONFIG.company.provisionalName}{' '}
+            across the {SITE_CONFIG.company.region} service area.
           </p>
           <div className="space-y-2">
             <h2 className="text-xl font-bold text-navy-900">
@@ -60,10 +60,22 @@ export function PrivacyPolicyPage() {
               3. Contact for Privacy Questions
             </h2>
             <p>
-              Once official contact information is confirmed in{' '}
-              <code>siteConfig.ts</code>, homeowners may request updates or
-              deletion of submitted inquiry details via{' '}
-              {SITE_CONFIG.contact.emailDisplay}.
+              Homeowners may request updates or deletion of submitted inquiry
+              details{' '}
+              {SITE_CONFIG.contact.emailHref ? (
+                <>
+                  via{' '}
+                  <a
+                    href={`mailto:${SITE_CONFIG.contact.emailHref}`}
+                    className="underline text-navy-900 hover:text-amber-gold"
+                  >
+                    {SITE_CONFIG.contact.emailDisplay}
+                  </a>
+                  .
+                </>
+              ) : (
+                <>through our Contact page.</>
+              )}
             </p>
           </div>
         </div>

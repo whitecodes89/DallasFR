@@ -106,7 +106,7 @@ export function AboutPage() {
                 />
               </div>
               <p className="mt-3 text-xs text-charcoal-500">
-                Editorial illustration of interior finish carpentry during a residential rebuild.
+                Interior finish carpentry and architectural trim work during residential reconstruction.
               </p>
             </div>
           </div>
