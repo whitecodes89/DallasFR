@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>/</loc>
+    <loc>https://whitecodes89.github.io/DallasFR/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>/about</loc>
+    <loc>https://whitecodes89.github.io/DallasFR/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/services/fire-damage-reconstruction</loc>
+    <loc>https://whitecodes89.github.io/DallasFR/services/fire-damage-reconstruction</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>/services/water-damage-repair</loc>
+    <loc>https://whitecodes89.github.io/DallasFR/services/water-damage-repair</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>/services/flood-damage-repair</loc>
+    <loc>https://whitecodes89.github.io/DallasFR/services/flood-damage-repair</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>/services/burst-pipe-damage-repair</loc>
+    <loc>https://whitecodes89.github.io/DallasFR/services/burst-pipe-damage-repair</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>/insurance-reconstruction</loc>
+    <loc>https://whitecodes89.github.io/DallasFR/insurance-reconstruction</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/service-areas</loc>
+    <loc>https://whitecodes89.github.io/DallasFR/service-areas</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/contact</loc>
+    <loc>https://whitecodes89.github.io/DallasFR/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

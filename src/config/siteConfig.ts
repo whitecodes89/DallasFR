@@ -10,6 +10,17 @@
  * It does NOT provide 24/7 emergency response, water extraction, or mitigation.
  */
 
+const RAW_BASE_URL =
+  typeof import.meta !== 'undefined' && import.meta.env
+    ? import.meta.env.BASE_URL
+    : '/';
+const BASE_URL = RAW_BASE_URL.endsWith('/') ? RAW_BASE_URL : `${RAW_BASE_URL}/`;
+
+export function resolveAssetPath(relativePath: string): string {
+  const cleanPath = relativePath.replace(/^\/+/, '');
+  return `${BASE_URL}${cleanPath}`;
+}
+
 export interface ServiceAreaConfig {
   id: string;
   name: string;
@@ -79,12 +90,12 @@ export const SITE_CONFIG = {
     endpointUrl: '',
   },
   images: {
-    hero: '/src/assets/images/hero_rebuilt_home_1797348183779.jpg',
-    fire: '/src/assets/images/service_fire_reconstruction_1797348184481.jpg',
-    water: '/src/assets/images/service_water_repair_1797348184011.jpg',
-    flood: '/src/assets/images/service_flood_repair_1797348184614.jpg',
-    pipe: '/src/assets/images/service_pipe_repair_1797348185061.jpg',
-    craftsmanship: '/src/assets/images/about_craftsmanship_1797348185648.jpg',
+    hero: resolveAssetPath('src/assets/images/hero_rebuilt_home_1797348183779.jpg'),
+    fire: resolveAssetPath('src/assets/images/service_fire_reconstruction_1797348184481.jpg'),
+    water: resolveAssetPath('src/assets/images/service_water_repair_1797348184011.jpg'),
+    flood: resolveAssetPath('src/assets/images/service_flood_repair_1797348184614.jpg'),
+    pipe: resolveAssetPath('src/assets/images/service_pipe_repair_1797348185061.jpg'),
+    craftsmanship: resolveAssetPath('src/assets/images/about_craftsmanship_1797348185648.jpg'),
   },
   serviceAreas: [
     {
@@ -185,7 +196,7 @@ export const SITE_CONFIG = {
       categoryLabel: 'Fire-Damaged Home Reconstruction',
       title: 'Open-Concept Living & Kitchen Rebuild (Sample Concept)',
       scopeSummary: 'Placeholder slot for verified structural framing, drywall, cabinetry, and interior finish reconstruction after fire damage.',
-      imageUrl: '/src/assets/images/service_fire_reconstruction_1797348184481.jpg',
+      imageUrl: resolveAssetPath('src/assets/images/service_fire_reconstruction_1797348184481.jpg'),
       imageAlt: 'Illustrative architectural concept of a reconstructed residential living room and kitchen with white oak cabinetry',
       isIllustrativeConcept: true,
     },
@@ -195,7 +206,7 @@ export const SITE_CONFIG = {
       categoryLabel: 'Water-Damaged Interior Repairs',
       title: 'Kitchen Flooring, Millwork & Cabinetry Repair (Sample Concept)',
       scopeSummary: 'Placeholder slot for verified subfloor, hardwood flooring, wainscoting, and kitchen rebuild photography.',
-      imageUrl: '/src/assets/images/service_water_repair_1797348184011.jpg',
+      imageUrl: resolveAssetPath('src/assets/images/service_water_repair_1797348184011.jpg'),
       imageAlt: 'Illustrative architectural concept of a newly repaired residential kitchen with oak flooring and shaker cabinets',
       isIllustrativeConcept: true,
     },
@@ -205,7 +216,7 @@ export const SITE_CONFIG = {
       categoryLabel: 'Flood-Damaged Property Repairs',
       title: 'Ground-Level Living Area & Trim Reconstruction (Sample Concept)',
       scopeSummary: 'Placeholder slot for verified ground-floor drywall, baseboard, door, and flooring replacement after flooding.',
-      imageUrl: '/src/assets/images/service_flood_repair_1797348184614.jpg',
+      imageUrl: resolveAssetPath('src/assets/images/service_flood_repair_1797348184614.jpg'),
       imageAlt: 'Illustrative architectural concept of a rebuilt residential family room and foyer with limestone tile floors',
       isIllustrativeConcept: true,
     },
@@ -215,7 +226,7 @@ export const SITE_CONFIG = {
       categoryLabel: 'Residential Renovation & Rebuilding',
       title: 'Primary Bath & Hallway Finish Carpentry (Sample Concept)',
       scopeSummary: 'Placeholder slot for verified before-and-after residential reconstruction documentation from completed DFW projects.',
-      imageUrl: '/src/assets/images/service_pipe_repair_1797348185061.jpg',
+      imageUrl: resolveAssetPath('src/assets/images/service_pipe_repair_1797348185061.jpg'),
       imageAlt: 'Illustrative architectural concept of a reconstructed bathroom and hallway with custom vanity and stone shower',
       isIllustrativeConcept: true,
     },

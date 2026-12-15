@@ -20,14 +20,25 @@ export interface SeoStructuredDataOptions {
   faqs?: ServiceFaq[];
 }
 
-export function buildCanonicalUrl(path: string, origin?: string): string {
+const DEFAULT_BASE_PATH =
+  typeof import.meta !== 'undefined' && import.meta.env
+    ? import.meta.env.BASE_URL
+    : '/';
+
+export function buildCanonicalUrl(
+  path: string,
+  origin?: string,
+  basePath: string = DEFAULT_BASE_PATH
+): string {
   const cleanOrigin = (
     origin ||
     SITE_CONFIG.company.canonicalBaseUrl ||
     ''
   ).replace(/\/+$/, '');
+  const normalizedBase = basePath === '/' ? '' : `/${basePath.replace(/^\/+|\/+$/g, '')}`;
   const normalizedPath = path.startsWith('/') ? path : `/${path}`;
-  return cleanOrigin ? `${cleanOrigin}${normalizedPath}` : normalizedPath;
+  const fullPath = `${normalizedBase}${normalizedPath}`;
+  return cleanOrigin ? `${cleanOrigin}${fullPath}` : fullPath;
 }
 
 export function buildStructuredDataGraph(options: SeoStructuredDataOptions) {
