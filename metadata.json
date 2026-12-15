@@ -1,0 +1,6 @@
+{
+  "name": "Home Again | Dallas–Fort Worth Residential Reconstruction",
+  "description": "Residential property reconstruction and repair services across Dallas–Fort Worth following fire, water, flood, and burst pipe damage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
